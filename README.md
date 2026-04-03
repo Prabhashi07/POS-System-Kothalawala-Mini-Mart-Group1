@@ -21,7 +21,7 @@ This is a simple Point of Sale (POS) system developed using Python and Tkinter. 
 2. Download the project files
 3. Run the following command:
 
-python pos_system.py
+python pos_system-1.py
 
 # Team Members
 - C/MTS/25/7062_WSA WIJERATHNA
